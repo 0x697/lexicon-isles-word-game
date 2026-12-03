@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lexicon Isles — Sail the Word Seas</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">&#9875;</span>
+      <div><div class="brand-name">LEXICON ISLES</div>
+      <div class="brand-sub">24 islands &middot; 6 word trials &middot; 192-word bank</div></div>
+    </div>
+    <div class="wallet">
+      <span class="pill" id="pill-stars">&#11088; <b id="stat-stars">0</b><span class="pill-dim">/72 stars</span></span>
+      <span class="pill" id="pill-gems">&#128142; <b id="stat-gems">0</b><span class="pill-dim">gems</span></span>
+      <span class="pill" id="pill-streak">&#128293; <b id="stat-streak">0</b><span class="pill-dim">streak</span></span>
+    </div>
+  </header>
+
+  <main id="screen"></main>
+
+  <footer id="foot">
+    <span>Keyboard + mouse &middot; no install, no network &middot; progress saves on this device</span>
+    <span id="foot-words"></span>
+  </footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
